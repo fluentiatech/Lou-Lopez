@@ -21,8 +21,8 @@ TEAMS = {"jairis": "Hozono Global Jairis", "uconn": "UConn", "fairfield": "Fairf
 
 # source file, team, caption, credit, tile ("", "big" or "tall"), focus (CSS object-position), alt text
 PHOTOS = [
-    ("jairis-renovacion-2026-gigantes.jpg", "jairis", "Hozono Global Jairis", "Gigantes del Basket", "big", "60% 40%",
-     "Lou López smiling on court in the black Hozono Global Jairis kit"),
+    ("jairis-19-manos-en-la-cintura.jpg", "jairis", "Liga Femenina Endesa", "", "big", "55% 30%",
+     "Lou López, number 19 in the black Hozono Global Jairis kit, standing on court with her hands on her hips"),
     ("jairis-copa-2025-IMG_7088.jpg", "jairis", "Copa de la Reina final · 2025", "Campo Atrás", "tall", "50% 45%",
      "Lou López, number 19, seen from behind as she goes up with the ball among defenders in the Copa de la Reina final"),
     ("jairis-copa-2025-gigantes.jpg", "jairis", "Copa de la Reina champions · 2025", "Gigantes del Basket", "", "50% 60%",
@@ -94,7 +94,7 @@ for i, (src, team, caption, credit, kind, focus, alt) in enumerate(PHOTOS, 1):
     boxes.append(f"""        <div class="lightbox" id="foto-{i:02d}" role="dialog" aria-label="Photo {i} of {n}">
           <figure>
             <img src="img/galeria/{i:02d}.webp" alt="{alt}" width="{lw}" height="{lh}" loading="lazy" />
-            <figcaption>{lead}{caption} <span>Photo: {credit}</span></figcaption>
+            <figcaption>{lead}{caption} {'<span>Photo: ' + credit + '</span>' if credit else ''}</figcaption>
           </figure>
           <a class="lightbox__nav lightbox__nav--prev" href="#{prev_id}" aria-label="Previous photo">{ARROW}</a>
           <a class="lightbox__nav lightbox__nav--next" href="#{next_id}" aria-label="Next photo">{ARROW}</a>
