@@ -23,6 +23,7 @@ OUT = os.path.join(ROOT, "img")
 # output name: (source under design/, crop box in source pixels, output width, keep transparency)
 CROPS = {
     "about-jairis.webp": ("fotos-candidatas/jairis-copa-2025-mentxaka-sonrisa.jpg", (0, 110, 2000, 1235), 1500, False),
+    "about-childhood.webp": ("fotos-candidatas/infancia-entrenamiento.jpg", (0, 24, 1051, 725), 1051, False),
     "career-fairfield.webp": ("fotos-candidatas/fairfield-mejor-jugadora-2022.jpg", (427, 0, 1493, 1333), 800, False),
     "career-uconn.webp": ("fotos-candidatas/uconn-vs-marquette.jpg", (432, 0, 1296, 1080), 800, False),
     "career-dallas.webp": ("fotos-candidatas/dallas-tiro-seattle.jpg", (60, 150, 960, 1275), 800, False),
