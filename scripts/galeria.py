@@ -17,24 +17,24 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "design", "fotos-galeria")
 OUT = os.path.join(ROOT, "img", "galeria")
 
-TEAMS = {"jairis": "Hozono Global Jairis", "uconn": "UConn", "fairfield": "Fairfield"}
+TEAMS = {"jairis": "Hozono Global Jairis", "dallas": "Dallas Wings", "uconn": "UConn", "fairfield": "Fairfield"}
 
 # source file, team, caption, credit, tile ("", "big" or "tall"), focus (CSS object-position), alt text
 PHOTOS = [
     ("jairis-19-manos-en-la-cintura.jpg", "jairis", "Liga Femenina Endesa", "", "big", "55% 30%",
      "Lou López, number 19 in the black Hozono Global Jairis kit, standing on court with her hands on her hips"),
-    ("jairis-copa-2025-IMG_7088.jpg", "jairis", "Copa de la Reina final · 2025", "Campo Atrás", "tall", "50% 45%",
-     "Lou López, number 19, seen from behind as she goes up with the ball among defenders in the Copa de la Reina final"),
+    ("uconn-tiro-georgetown.jpg", "uconn", "UConn · 2022–23", "", "tall", "48% 45%",
+     "Lou López, number 11 for UConn, rising for a jump shot over a Georgetown defender"),
     ("jairis-copa-2025-gigantes.jpg", "jairis", "Copa de la Reina champions · 2025", "Gigantes del Basket", "", "50% 60%",
      "The Hozono Global Jairis squad lifting the 2025 Copa de la Reina trophy on court under falling confetti"),
-    ("jairis-copa-2025-IMG_6933.jpg", "jairis", "Copa de la Reina final · 2025", "Campo Atrás", "tall", "60% 42%",
-     "Lou López dribbling up the floor next to a teammate in the Copa de la Reina final"),
+    ("dallas-sonrisa-banquillo.jpg", "dallas", "Dallas Wings · WNBA", "", "tall", "45% 40%",
+     "Lou López smiling on the Dallas Wings bench in a black Texas warm-up shirt"),
     ("jairis-entrevista-2025-gigantes.jpg", "jairis", "Hozono Global Jairis", "Gigantes del Basket", "", "50% 35%",
      "Lou López laughing during a warm-up with Hozono Global Jairis"),
     ("jairis-feb-2024-b.jpg", "jairis", "Liga Femenina Endesa · 2024", "FEB", "", "75% 40%",
      "Lou López looking across the court during a home game in Alcantarilla"),
-    ("jairis-copa-2025-IMG_6687.jpg", "jairis", "Copa de la Reina final · 2025", "Campo Atrás", "", "35% 50%",
-     "Lou López, number 19, watching a team-mate's shot from the wing in the Copa de la Reina final"),
+    ("fairfield-tiro-monmouth.jpg", "fairfield", "Fairfield · 2021–22", "", "", "50% 32%",
+     "Lou López, number 11 for Fairfield, releasing a jump shot over a Monmouth defender"),
     ("uconn-accion.jpg", "uconn", "UConn · 2022–23", "UConn Athletics", "big", "45% 50%",
      "Lou López driving to the basket for UConn against Duke"),
     ("uconn-vs-marquette.jpg", "uconn", "UConn · 2022–23", "UConn Athletics", "tall", "45% 40%",
@@ -59,8 +59,8 @@ PHOTOS = [
      "Lou López driving past a Siena defender"),
     ("fairfield-2021-12-18.jpg", "fairfield", "Fairfield · 2021–22", "Fairfield Athletics", "", "50% 40%",
      "Lou López shooting a jumper for Fairfield"),
-    ("fairfield-2021-03-12.jpg", "fairfield", "Fairfield · 2020–21", "Fairfield Athletics", "", "35% 45%",
-     "Lou López dribbling against a Marist defender"),
+    ("dallas-8-en-pista.jpg", "dallas", "Dallas Wings · WNBA", "", "", "50% 35%",
+     "Lou López, number 8 in the white Dallas Wings uniform, waiting on court during a game"),
 ]
 
 ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg>'

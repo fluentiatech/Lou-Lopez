@@ -1629,6 +1629,7 @@ body {
 }
 
 .gallery:has(#team-jairis:checked) .tile:not([data-team='jairis']),
+.gallery:has(#team-dallas:checked) .tile:not([data-team='dallas']),
 .gallery:has(#team-uconn:checked) .tile:not([data-team='uconn']),
 .gallery:has(#team-fairfield:checked) .tile:not([data-team='fairfield']) {
   display: none;
