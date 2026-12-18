@@ -1,0 +1,957 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lou López Sénéchal — Jugadora de baloncesto</title>
+    <meta
+      name="description"
+      content="Web oficial de Lou López Sénéchal, jugadora profesional de baloncesto. Misma pasión. Sueños más grandes."
+    />
+    <meta name="theme-color" content="#f2eee9" />
+    <link rel="alternate" hreflang="en" href="https://fluentiatech.github.io/Lou-Lopez/" />
+    <link rel="alternate" hreflang="es" href="https://fluentiatech.github.io/Lou-Lopez/es/" />
+    <link rel="alternate" hreflang="fr" href="https://fluentiatech.github.io/Lou-Lopez/fr/" />
+    <link rel="alternate" hreflang="x-default" href="https://fluentiatech.github.io/Lou-Lopez/" />
+    <link rel="icon" href="../img/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../fonts/montserrat-latin-variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" href="../img/hero-reel.webp" fetchpriority="high" />
+    <link rel="stylesheet" href="../css/styles.css?v=20261218a" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="#home" class="brand" aria-label="Lou López Sénéchal, inicio">
+          <!-- LLS monogram: two L's close the square, the S zigzags between them (design/logo/lls-minimal.svg) -->
+          <svg class="brand__mark" viewBox="0 0 280 280" fill="currentColor" aria-hidden="true">
+            <path d="M100 0H280V30H100Z M250 0H280V192H250Z M0 88H30V280H0Z M0 250H180V280H0Z M50 125H230V155H50Z M200 30H250V37.3L85.6 125H50V110Z M80 250H30V242.7L194.4 155H230V170Z" />
+          </svg>
+          <span class="brand__name">Lou López Sénéchal</span>
+        </a>
+
+        <nav class="nav" aria-label="Principal">
+          <a href="#home" aria-current="location">Inicio</a>
+          <a href="#about">Sobre mí</a>
+          <a href="#career">Trayectoria</a>
+          <a href="#highlights">Jugadas</a>
+          <a href="#contact">Contacto</a>
+        </nav>
+
+        <nav class="lang" aria-label="Idioma"><a href="../" hreflang="en" lang="en" title="English">EN</a><a href="./" hreflang="es" lang="es" title="Español" aria-current="true">ES</a><a href="../fr/" hreflang="fr" lang="fr" title="Français">FR</a></nav>
+
+        <!-- Mobile only. The menu opens while #menu is the URL target, so it needs no JavaScript. -->
+        <div class="menu-toggle">
+          <span></span>
+          <span></span>
+          <a class="menu-toggle__open" href="#menu" aria-label="Abrir menú"></a>
+          <a class="menu-toggle__close" href="#home" aria-label="Cerrar menú"></a>
+        </div>
+      </div>
+
+      <nav id="menu" class="menu" aria-label="Menú móvil">
+        <a href="#home"><span aria-hidden="true">01</span>Inicio</a>
+        <a href="#about"><span aria-hidden="true">02</span>Sobre mí</a>
+        <a href="#career"><span aria-hidden="true">03</span>Trayectoria</a>
+        <a href="#highlights"><span aria-hidden="true">04</span>Jugadas</a>
+        <a href="#contact"><span aria-hidden="true">05</span>Contacto</a>
+        <nav class="lang" aria-label="Idioma"><a href="../" hreflang="en" lang="en" title="English">EN</a><a href="./" hreflang="es" lang="es" title="Español" aria-current="true">ES</a><a href="../fr/" hreflang="fr" lang="fr" title="Français">FR</a></nav>
+      </nav>
+    </header>
+
+    <main>
+      <!-- All SVG coordinates are in the design stage: 1672 × 941 (the approved mockup) -->
+      <section id="home" class="hero">
+        <!-- Highlight reel: six plays from img/clips cut into one silent loop (see design/clips/FUENTES.md).
+             One file and no JavaScript; with reduced motion only the poster frame shows. -->
+        <div class="hero__reel" aria-hidden="true">
+          <video autoplay muted loop playsinline preload="auto" poster="../img/hero-reel.webp" width="1920" height="1080">
+            <!-- Portrait screens get a vertical cut that follows Lou through each play; everything else 1080p -->
+            <source src="../img/hero-reel-movil.mp4" type="video/mp4" media="(max-aspect-ratio: 21/20)" />
+            <source src="../img/hero-reel.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="hero__stage">
+          <div class="hero__copy">
+            <p class="hero__eyebrow">Jugadora de baloncesto</p>
+            <h1 class="hero__title">
+              <span>Lou</span>
+              <span>López</span>
+              <span>Sénéchal</span>
+            </h1>
+            <p class="hero__tagline">
+              Misma pasión.<br />
+              <span class="hero__dream">Sueños más grandes.</span>
+            </p>
+            <a class="hero__cta" href="#about">
+              Sobre mí
+              <svg viewBox="0 0 24 10" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+                <path d="M0 5h23M18.6 0.8 23 5l-4.4 4.2" />
+              </svg>
+            </a>
+          </div>
+
+          <a class="hero__scroll" href="#about">
+            <span class="hero__scroll-line" aria-hidden="true"></span>
+            Desliza
+          </a>
+        </div>
+      </section>
+
+      <!-- ─────────────── About ───────────────
+           Copy is a draft in Lou's voice, built only from things she has said in interviews
+           (Gigantes 2024 and 2025, ESPN 2023, Milenio 2025, her May 2026 statement). She should review it.
+
+           Photos come from design/fotos-candidatas/ via scripts/fotos.py and are credited under
+           each one. They belong to their owners: get permission before publishing the site.
+-->
+      <section id="about" class="about">
+        <div class="wrap">
+          <header class="about__head">
+            <p class="section-label"><span>01</span>Sobre mí</p>
+            <h2 class="statement">
+              <span style="--i: 0">México</span> <span style="--i: 1">y</span> <span style="--i: 2">Francia</span> <span style="--i: 3">son</span> <span style="--i: 4">mi</span> <span style="--i: 5">casa.</span>
+              <strong><span style="--i: 6">El</span> <span style="--i: 7">baloncesto</span> <span style="--i: 8">es</span> <span style="--i: 9">como</span> <span style="--i: 10">encontré</span> <span style="--i: 11">mi</span> <span style="--i: 12">sitio.</span></strong>
+            </h2>
+          </header>
+
+          <div class="story">
+            <figure class="ph ph--portrait story__portrait reveal">
+              <div class="ph__frame">
+                <img src="../img/about-portrait.webp" alt="Lou López con la equipación negra y amarilla del Hozono Global Jairis, con un balón al hombro y señalando a la cámara" width="1280" height="1600" loading="lazy" />
+              </div>
+              <figcaption>Foto: Hozono Global Jairis</figcaption>
+            </figure>
+
+            <div class="story__text">
+              <article class="chapter reveal">
+                <h3>Dos hogares</h3>
+                <p>
+                  Nací en Guadalajara, de padre mexicano y madre francesa. Cuando tenía cinco años, mi madre y yo nos mudamos a Grenoble, y cada año volvía a México a ver a mi padre. Crecer con dos familias y dos culturas me hizo quien soy, y también mi forma de jugar.
+                </p>
+              </article>
+
+              <article class="chapter reveal">
+                <h3>La pista</h3>
+                <p>
+                  Era una niña tímida en un país nuevo. A los ocho años probé el baloncesto en el colegio. Era nuevo para toda la clase, así que por una vez no era yo la de fuera. En la pista me sentía una más.
+                </p>
+              </article>
+
+              <figure class="ph ph--landscape reveal">
+                <div class="ph__frame">
+                  <img src="../img/about-childhood.webp" alt="Lou López de niña, con el número 8, subiendo el balón en un partido de categorías inferiores" width="1051" height="701" loading="lazy" />
+                </div>
+                <figcaption>Los primeros años en la pista</figcaption>
+              </figure>
+
+              <article class="chapter reveal">
+                <h3>El camino largo</h3>
+                <p>
+                  Casi nada salió según lo previsto. El año en Irlanda nunca estuvo en los planes, pero me enseñó inglés y me preparó para más. Desde allí, mi padrastro y yo escribimos a cientos de universidades americanas, y unas pocas contestaron. Seguí mi instinto hasta Fairfield, donde me quedé cuatro años. En mi último año ganamos la conferencia por primera vez en 20 años. Mi único y último año en UConn fue increíble. La noche del draft fue una experiencia única que nunca olvidaré. Oyes tu nombre y piensas: ¿cómo llegué hasta aquí?
+                </p>
+              </article>
+
+              <article class="chapter reveal">
+                <h3>Ahora</h3>
+                <p>
+                  Hoy juego en España con el Hozono Global Jairis. Después de tantas mudanzas, aquí he encontrado estabilidad y un club que se siente como una familia. Por el camino ha habido lesiones y recuperaciones largas, pero los objetivos siguen siendo los mismos. ¿Qué viene ahora?
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <figure class="quote">
+          <svg class="quote__mark" viewBox="0 0 280 280" fill="currentColor" aria-hidden="true">
+            <path d="M100 0H280V30H100Z M250 0H280V192H250Z M0 88H30V280H0Z M0 250H180V280H0Z M50 125H230V155H50Z M200 30H250V37.3L85.6 125H50V110Z M80 250H30V242.7L194.4 155H230V170Z" />
+          </svg>
+          <div class="wrap">
+            <blockquote class="reveal">
+              Nunca hay un camino perfecto, una manera perfecta. <strong>Está tu manera.</strong>
+            </blockquote>
+            <figcaption class="reveal">Lou, en ESPN · 2023</figcaption>
+          </div>
+        </figure>
+
+        <div class="wrap">
+          <div class="glance">
+            <figure class="ph ph--wide reveal">
+              <div class="ph__frame">
+                <img src="../img/about-jairis.webp" alt="Lou López, número 19, sonriendo y señalando a una compañera tras una canasta en la final de la Copa de la Reina 2025" width="1500" height="844" loading="lazy" />
+              </div>
+              <figcaption>Final de la Copa de la Reina · 2025. Foto: María Mentxaka</figcaption>
+            </figure>
+
+            <dl class="facts reveal">
+              <div><dt>Nacimiento</dt><dd>Guadalajara, México · 1998</dd></div>
+              <div><dt>Creció en</dt><dd>Grenoble, Francia</dd></div>
+              <div><dt>Posición</dt><dd>Alera</dd></div>
+              <div><dt>Altura</dt><dd>1.85 m · 6′1″</dd></div>
+              <div><dt>Club</dt><dd>Hozono Global Jairis</dd></div>
+              <div><dt>Idiomas</dt><dd>Español, francés, inglés</dd></div>
+            </dl>
+          </div>
+
+          <ul class="values">
+            <li class="reveal">
+              <h3>El equipo, primero</h3>
+              <p>Los logros que más disfruto son los que compartimos.</p>
+            </li>
+            <li class="reveal">
+              <h3>Adaptarme</h3>
+              <p>Países nuevos, idiomas nuevos, roles nuevos. Me adapto rápido, y cada cambio me ha ayudado a crecer.</p>
+            </li>
+            <li class="reveal">
+              <h3>Competir</h3>
+              <p>Me encanta competir. Llegar al máximo nivel es difícil, y mantenerse ahí también.</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Places she has lived and played, in order. Decorative: the second half repeats the first for the loop. -->
+        <div class="ticker" aria-hidden="true">
+          <div class="ticker__track">
+            <span>Guadalajara</span><span>Grenoble</span><span>Dublin</span><span>Fairfield</span><span>Storrs</span><span>Dallas</span><span>Brno</span><span>Alcantarilla</span>
+            <span>Guadalajara</span><span>Grenoble</span><span>Dublin</span><span>Fairfield</span><span>Storrs</span><span>Dallas</span><span>Brno</span><span>Alcantarilla</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─────────────── Career ───────────────
+           One stage per stop, in order. Numbers are per-game averages.
+           Sources: FEB official stats (Jairis, all competitions), FIBA (EuroCup Women 2024-25),
+           BeBasket (EuroCup Women 2025-26), Eurobasket (Brno), Wikipedia tables (NCAA and WNBA).
+           Photo placeholders work as in About: put an <img> inside the .ph__frame. -->
+      <section id="career" class="career">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="section-label"><span>02</span>Trayectoria</p>
+            <h2 class="statement">
+              <span style="--i: 0">El</span> <span style="--i: 1">camino</span> <span style="--i: 2">hasta</span> <span style="--i: 3">hoy,</span>
+              <strong><span style="--i: 4">parada</span> <span style="--i: 5">a</span> <span style="--i: 6">parada.</span></strong>
+            </h2>
+          </header>
+
+          <ol class="stages">
+            <li class="stage stage--brief">
+              <div class="stage__when">
+                <p class="stage__years">Hasta 2017</p>
+                <p class="stage__place">Grenoble, Francia</p>
+              </div>
+              <div class="stage__body">
+                <div class="stage__main reveal">
+                  <p class="stage__league"><span>01</span>Club de formación</p>
+                  <h3 class="stage__team">La Tronche Meylan</h3>
+                  <p class="stage__text">Primer club, cerca de casa. Donde aprendió el juego.</p>
+                </div>
+              </div>
+            </li>
+            <li class="stage stage--brief">
+              <div class="stage__when">
+                <p class="stage__years">2017–18</p>
+                <p class="stage__place">Dublín, Irlanda</p>
+              </div>
+              <div class="stage__body">
+                <div class="stage__main reveal">
+                  <p class="stage__league"><span>02</span>Academia</p>
+                  <h3 class="stage__team">North Atlantic Basketball Academy</h3>
+                  <p class="stage__text">Un año de inglés y entrenamientos diarios contra chicos.</p>
+                </div>
+              </div>
+            </li>
+            <li class="stage">
+              <div class="stage__when">
+                <p class="stage__years">2018–22</p>
+                <p class="stage__place">Fairfield, EE. UU.</p>
+              </div>
+              <div class="stage__body">
+                <div class="stage__main reveal">
+                  <p class="stage__league"><span>03</span>NCAA División I · MAAC</p>
+                  <h3 class="stage__team">Fairfield Stags</h3>
+                  <p class="stage__text">Novata del Año en su primera temporada, Jugadora del Año en la última. Campeonas de la conferencia en 2022, el primer título del programa en 24 años.</p>
+                  <table class="stats">
+                    <caption>Promedios por temporada con Fairfield Stags</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Temporada</th>
+                        <th scope="col"><abbr title="Partidos jugados">PJ</abbr></th>
+                        <th scope="col" class="col-min"><abbr title="Minutos por partido">MIN</abbr></th>
+                        <th scope="col"><abbr title="Puntos por partido">PTS</abbr></th>
+                        <th scope="col"><abbr title="Rebotes por partido">REB</abbr></th>
+                        <th scope="col"><abbr title="Asistencias por partido">AST</abbr></th>
+                        <th scope="col"><abbr title="Porcentaje de triples">T3%</abbr></th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><th scope="row"><span class="stat__season">2018–19</span><span class="stat__comp">NCAA · MAAC</span></th><td>22</td><td class="col-min">30.5</td><td class="stat__pts">11.8</td><td>4.7</td><td>1.8</td><td>32.8</td></tr>
+                      <tr><th scope="row"><span class="stat__season">2019–20</span><span class="stat__comp">NCAA · MAAC</span></th><td>30</td><td class="col-min">34.3</td><td class="stat__pts">15.5</td><td>5.7</td><td>1.6</td><td>39.2</td></tr>
+                      <tr><th scope="row"><span class="stat__season">2020–21</span><span class="stat__comp">NCAA · MAAC</span></th><td>16</td><td class="col-min">33.4</td><td class="stat__pts">16.9</td><td>3.4</td><td>1.6</td><td>40.7</td></tr>
+                      <tr><th scope="row"><span class="stat__season">2021–22</span><span class="stat__comp">NCAA · MAAC</span></th><td>31</td><td class="col-min">34.0</td><td class="stat__pts">19.5</td><td>4.6</td><td>1.1</td><td>40.9</td></tr>
+                    </tbody>
+                  </table>
+                  <ul class="honours">
+                    <li>Novata del Año de la MAAC · 2019</li>
+                    <li>Primer quinteto All-MAAC · 2020, 2021, 2022</li>
+                    <li>Jugadora del Año de la MAAC · 2022</li>
+                    <li>MVP del torneo de la MAAC · 2022</li>
+                  </ul>
+                </div>
+                <figure class="ph stage__photo reveal">
+                  <div class="ph__frame">
+                    <img src="../img/career-fairfield.webp" alt="Lou López celebrando en la pista con el uniforme de Fairfield Stags, con los puños apretados" width="800" height="1000" loading="lazy" />
+                  </div>
+                  <figcaption>Foto: Fairfield Athletics</figcaption>
+                </figure>
+              </div>
+            </li>
+            <li class="stage">
+              <div class="stage__when">
+                <p class="stage__years">2022–23</p>
+                <p class="stage__place">Storrs, EE. UU.</p>
+              </div>
+              <div class="stage__body">
+                <div class="stage__main reveal">
+                  <p class="stage__league"><span>04</span>NCAA División I · Big East</p>
+                  <h3 class="stage__team">UConn Huskies</h3>
+                  <p class="stage__text">Una temporada, 37 partidos, 37 de titular.</p>
+                  <table class="stats">
+                    <caption>Promedios por temporada con UConn Huskies</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Temporada</th>
+                        <th scope="col"><abbr title="Partidos jugados">PJ</abbr></th>
+                        <th scope="col" class="col-min"><abbr title="Minutos por partido">MIN</abbr></th>
+                        <th scope="col"><abbr title="Puntos por partido">PTS</abbr></th>
+                        <th scope="col"><abbr title="Rebotes por partido">REB</abbr></th>
+                        <th scope="col"><abbr title="Asistencias por partido">AST</abbr></th>
+                        <th scope="col"><abbr title="Porcentaje de triples">T3%</abbr></th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><th scope="row"><span class="stat__season">2022–23</span><span class="stat__comp">NCAA · Big East</span></th><td>37</td><td class="col-min">31.5</td><td class="stat__pts">15.5</td><td>3.1</td><td>1.6</td><td>44.0</td></tr>
+                    </tbody>
+                  </table>
+                  <ul class="honours">
+                    <li>Primer quinteto All-Big East · 2023</li>
+                    <li>Quinteto ideal del torneo Big East · 2023</li>
+                  </ul>
+                </div>
+                <figure class="ph stage__photo reveal">
+                  <div class="ph__frame">
+                    <img src="../img/career-uconn.webp" alt="Lou López protegiendo el balón ante una defensora de Marquette, jugando con UConn" width="800" height="1000" loading="lazy" />
+                  </div>
+                  <figcaption>Foto: UConn Athletics</figcaption>
+                </figure>
+              </div>
+            </li>
+            <li class="stage">
+              <div class="stage__when">
+                <p class="stage__years">2023–24</p>
+                <p class="stage__place">Dallas, EE. UU.</p>
+              </div>
+              <div class="stage__body">
+                <div class="stage__main reveal">
+                  <p class="stage__league"><span>05</span>WNBA</p>
+                  <h3 class="stage__team">Dallas Wings</h3>
+                  <p class="stage__text">Quinta elección del draft de 2023 y la primera jugadora nacida en México en ser seleccionada. Una operación de rodilla retrasó su debut hasta 2024.</p>
+                  <table class="stats">
+                    <caption>Promedios por temporada con Dallas Wings</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Temporada</th>
+                        <th scope="col"><abbr title="Partidos jugados">PJ</abbr></th>
+                        <th scope="col" class="col-min"><abbr title="Minutos por partido">MIN</abbr></th>
+                        <th scope="col"><abbr title="Puntos por partido">PTS</abbr></th>
+                        <th scope="col"><abbr title="Rebotes por partido">REB</abbr></th>
+                        <th scope="col"><abbr title="Asistencias por partido">AST</abbr></th>
+                        <td aria-hidden="true"></td>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><th scope="row"><span class="stat__season">2023</span><span class="stat__comp">WNBA</span></th><td colspan="6" class="stat__note">No jugó · operación de rodilla</td></tr>
+                      <tr><th scope="row"><span class="stat__season">2024</span><span class="stat__comp">WNBA</span></th><td>27</td><td class="col-min">4.6</td><td class="stat__pts">0.9</td><td>0.4</td><td>0.4</td><td></td></tr>
+                    </tbody>
+                  </table>
+                  <ul class="honours">
+                    <li>Elección n.º 5 · Draft WNBA 2023</li>
+                  </ul>
+                </div>
+                <figure class="ph stage__photo reveal">
+                  <div class="ph__frame">
+                    <img src="../img/career-dallas.webp" alt="Lou López, número 8 de las Dallas Wings, lanzando en suspensión sobre una defensora de Seattle Storm" width="800" height="1000" loading="lazy" />
+                  </div>
+                  <figcaption>Dallas Wings en Seattle · 2024</figcaption>
+                </figure>
+              </div>
+            </li>
+            <li class="stage">
+              <div class="stage__when">
+                <p class="stage__years">2023</p>
+                <p class="stage__place">Brno, República Checa</p>
+              </div>
+              <div class="stage__body">
+                <div class="stage__main reveal">
+                  <p class="stage__league"><span>06</span>ŽBL · EuroCup Women</p>
+                  <h3 class="stage__team">Žabiny Brno</h3>
+                  <p class="stage__text">Primeros meses como profesional.</p>
+                  <table class="stats">
+                    <caption>Promedios por temporada con Žabiny Brno</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Temporada</th>
+                        <th scope="col"><abbr title="Partidos jugados">PJ</abbr></th>
+                        <th scope="col" class="col-min"><abbr title="Minutos por partido">MIN</abbr></th>
+                        <th scope="col"><abbr title="Puntos por partido">PTS</abbr></th>
+                        <th scope="col"><abbr title="Rebotes por partido">REB</abbr></th>
+                        <th scope="col"><abbr title="Asistencias por partido">AST</abbr></th>
+                        <th scope="col"><abbr title="Porcentaje de triples">T3%</abbr></th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><th scope="row"><span class="stat__season">2023–24</span><span class="stat__comp">ŽBL</span></th><td>8</td><td class="col-min">–</td><td class="stat__pts">9.8</td><td>3.4</td><td>–</td><td>–</td></tr>
+                      <tr><th scope="row"><span class="stat__season">2023–24</span><span class="stat__comp">EuroCup Women</span></th><td>8</td><td class="col-min">–</td><td class="stat__pts">9.8</td><td>1.8</td><td>1.4</td><td>–</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <figure class="ph stage__photo reveal">
+                  <div class="ph__frame">
+                    <img src="../img/career-brno.webp" alt="Lou López, número 11 con la equipación morada del Žabiny Brno, lanzando en suspensión sobre una defensora" width="800" height="1000" loading="lazy" />
+                  </div>
+                  <figcaption>Žabiny Brno · 2023</figcaption>
+                </figure>
+              </div>
+            </li>
+            <li class="stage">
+              <div class="stage__when">
+                <p class="stage__years">Desde 2023</p>
+                <p class="stage__place">Francia</p>
+              </div>
+              <div class="stage__body">
+                <div class="stage__main reveal">
+                  <p class="stage__league"><span>07</span>Selección absoluta</p>
+                  <h3 class="stage__team">Francia</h3>
+                  <p class="stage__text">Primera convocatoria a los 25 años, para la clasificación del EuroBasket.</p>
+                </div>
+                <figure class="ph stage__photo reveal">
+                  <div class="ph__frame">
+                    <img src="../img/career-france.webp" alt="Lou López subiendo el balón con Francia, con el número 8" width="800" height="1000" loading="lazy" />
+                  </div>
+                  <figcaption>Francia</figcaption>
+                </figure>
+              </div>
+            </li>
+            <li class="stage stage--current">
+              <div class="stage__when">
+                <p class="stage__years">2024–hoy</p>
+                <p class="stage__place">Alcantarilla, España</p>
+              </div>
+              <div class="stage__body">
+                <div class="stage__main reveal">
+                  <p class="stage__league"><span>08</span>Liga Femenina Endesa · EuroCup Women <em>Club actual</em></p>
+                  <h3 class="stage__team">Hozono Global Jairis</h3>
+                  <p class="stage__text">Copa de la Reina en 2025, el primer gran título del club, con 27 puntos en la final. Con contrato hasta 2027.</p>
+                  <table class="stats">
+                    <caption>Promedios por temporada con Hozono Global Jairis</caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Temporada</th>
+                        <th scope="col"><abbr title="Partidos jugados">PJ</abbr></th>
+                        <th scope="col" class="col-min"><abbr title="Minutos por partido">MIN</abbr></th>
+                        <th scope="col"><abbr title="Puntos por partido">PTS</abbr></th>
+                        <th scope="col"><abbr title="Rebotes por partido">REB</abbr></th>
+                        <th scope="col"><abbr title="Asistencias por partido">AST</abbr></th>
+                        <th scope="col"><abbr title="Porcentaje de triples">T3%</abbr></th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><th scope="row"><span class="stat__season">2023–24</span><span class="stat__comp">LF Endesa · desde enero</span></th><td>13</td><td class="col-min">27.7</td><td class="stat__pts">10.8</td><td>2.4</td><td>1.1</td><td>44.2</td></tr>
+                      <tr><th scope="row"><span class="stat__season">2024–25</span><span class="stat__comp">LF Endesa</span></th><td>27</td><td class="col-min">24.7</td><td class="stat__pts">10.3</td><td>2.6</td><td>1.0</td><td>38.9</td></tr>
+                      <tr><th scope="row"><span class="stat__season">2024–25</span><span class="stat__comp">Copa de la Reina</span></th><td>3</td><td class="col-min">22.7</td><td class="stat__pts">18.7</td><td>3.0</td><td>0.7</td><td>66.7</td></tr>
+                      <tr><th scope="row"><span class="stat__season">2024–25</span><span class="stat__comp">EuroCup Women</span></th><td>8</td><td class="col-min">23.7</td><td class="stat__pts">11.0</td><td>2.8</td><td>1.6</td><td>35.1</td></tr>
+                      <tr><th scope="row"><span class="stat__season">2025–26</span><span class="stat__comp">LF Endesa · hasta febrero, lesión de rodilla</span></th><td>19</td><td class="col-min">26.1</td><td class="stat__pts">11.7</td><td>2.7</td><td>1.3</td><td>38.1</td></tr>
+                      <tr><th scope="row"><span class="stat__season">2025–26</span><span class="stat__comp">EuroCup Women</span></th><td>8</td><td class="col-min">25.8</td><td class="stat__pts">9.1</td><td>2.8</td><td>1.9</td><td>17.6</td></tr>
+                    </tbody>
+                  </table>
+                  <ul class="honours">
+                    <li>Copa de la Reina · 2025</li>
+                    <li>Quinteto ideal de la Copa de la Reina · 2025</li>
+                  </ul>
+                </div>
+                <figure class="ph stage__photo reveal">
+                  <div class="ph__frame">
+                    <img src="../img/career-jairis.webp" alt="Lou López besando el trofeo de la Copa de la Reina en la pista bajo una lluvia de confeti" width="800" height="1000" loading="lazy" />
+                  </div>
+                  <figcaption>Campeonas de la Copa de la Reina · 2025</figcaption>
+                </figure>
+              </div>
+            </li>
+          </ol>
+
+          <p class="career__note">Promedios por partido. Liga regular salvo que se indique.</p>
+        </div>
+      </section>
+
+      <!-- ─────────────── Gallery ───────────────
+           The tiles and lightboxes are generated: edit the list in scripts/galeria.py and run it.
+           No JavaScript: the team filter is radio buttons + :has(), and a photo opens while it is the URL target.
+           Photos are credited in the lightbox and belong to their owners (see design/fotos-galeria/FUENTES.md). -->
+      <section id="gallery" class="gallery">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="section-label"><span>03</span>Galería</p>
+            <h2 class="statement">
+              <span style="--i: 0">El</span> <span style="--i: 1">juego,</span>
+              <strong><span style="--i: 2">fotograma</span> <span style="--i: 3">a</span> <span style="--i: 4">fotograma.</span></strong>
+            </h2>
+          </header>
+
+          <fieldset class="gallery__filter">
+            <legend>Ver fotos de</legend>
+            <label><input type="radio" name="team" id="team-all" checked /><span>Todas</span></label>
+            <label><input type="radio" name="team" id="team-jairis" /><span>Jairis</span></label>
+            <label><input type="radio" name="team" id="team-dallas" /><span>Dallas</span></label>
+            <label><input type="radio" name="team" id="team-uconn" /><span>UConn</span></label>
+            <label><input type="radio" name="team" id="team-fairfield" /><span>Fairfield</span></label>
+          </fieldset>
+
+          <!-- galeria:inicio (generated by scripts/galeria.py) -->
+          <div class="gallery__grid">
+            <a class="tile tile--big reveal" id="t-01" href="#foto-01" data-team="jairis">
+              <img src="../img/galeria/01-t.webp" alt="Lou López, número 19 con la equipación negra del Hozono Global Jairis, en la pista con las manos en la cintura" width="1280" height="853" loading="lazy" style="object-position: 55% 30%" />
+              <span class="tile__label">Liga Femenina Endesa</span>
+            </a>
+            <a class="tile tile--tall reveal" id="t-02" href="#foto-02" data-team="uconn">
+              <img src="../img/galeria/02-t.webp" alt="Lou López, número 11 de UConn, lanzando en suspensión sobre una defensora de Georgetown" width="700" height="1053" loading="lazy" style="object-position: 48% 45%" />
+              <span class="tile__label">UConn · 2022–23</span>
+            </a>
+            <a class="tile reveal" id="t-03" href="#foto-03" data-team="jairis">
+              <img src="../img/galeria/03-t.webp" alt="La plantilla del Hozono Global Jairis levantando el trofeo de la Copa de la Reina 2025 bajo una lluvia de confeti" width="900" height="544" loading="lazy" style="object-position: 50% 60%" />
+              <span class="tile__label">Campeonas de la Copa de la Reina · 2025</span>
+            </a>
+            <a class="tile tile--tall reveal" id="t-04" href="#foto-04" data-team="dallas">
+              <img src="../img/galeria/04-t.webp" alt="Lou López sonriendo en el banquillo de las Dallas Wings con una camiseta negra de calentamiento de Texas" width="700" height="1050" loading="lazy" style="object-position: 45% 40%" />
+              <span class="tile__label">Dallas Wings · WNBA</span>
+            </a>
+            <a class="tile reveal" id="t-05" href="#foto-05" data-team="jairis">
+              <img src="../img/galeria/05-t.webp" alt="Lou López riendo durante un calentamiento con el Hozono Global Jairis" width="900" height="520" loading="lazy" style="object-position: 50% 35%" />
+              <span class="tile__label">Hozono Global Jairis</span>
+            </a>
+            <a class="tile reveal" id="t-06" href="#foto-06" data-team="jairis">
+              <img src="../img/galeria/06-t.webp" alt="Lou López mirando la pista durante un partido en casa en Alcantarilla" width="645" height="430" loading="lazy" style="object-position: 75% 40%" />
+              <span class="tile__label">Liga Femenina Endesa · 2024</span>
+            </a>
+            <a class="tile reveal" id="t-07" href="#foto-07" data-team="fairfield">
+              <img src="../img/galeria/07-t.webp" alt="Lou López, número 11 de Fairfield, soltando un tiro en suspensión sobre una defensora de Monmouth" width="700" height="1050" loading="lazy" style="object-position: 50% 32%" />
+              <span class="tile__label">Fairfield · 2021–22</span>
+            </a>
+            <a class="tile tile--big reveal" id="t-08" href="#foto-08" data-team="uconn">
+              <img src="../img/galeria/08-t.webp" alt="Lou López penetrando hacia el aro con UConn ante Duke" width="1280" height="720" loading="lazy" style="object-position: 45% 50%" />
+              <span class="tile__label">UConn · 2022–23</span>
+            </a>
+            <a class="tile tile--tall reveal" id="t-09" href="#foto-09" data-team="uconn">
+              <img src="../img/galeria/09-t.webp" alt="Lou López protegiendo el balón ante una defensora de Marquette" width="900" height="506" loading="lazy" style="object-position: 45% 40%" />
+              <span class="tile__label">UConn · 2022–23</span>
+            </a>
+            <a class="tile reveal" id="t-10" href="#foto-10" data-team="uconn">
+              <img src="../img/galeria/10-t.webp" alt="Lou López, número 11, con los brazos abiertos en Villanova" width="900" height="506" loading="lazy" style="object-position: 50% 45%" />
+              <span class="tile__label">UConn · 2022–23</span>
+            </a>
+            <a class="tile reveal" id="t-11" href="#foto-11" data-team="uconn">
+              <img src="../img/galeria/11-t.webp" alt="Lou López chocando la mano con una compañera de UConn" width="900" height="508" loading="lazy" style="object-position: 72% 40%" />
+              <span class="tile__label">UConn · 2022–23</span>
+            </a>
+            <a class="tile reveal" id="t-12" href="#foto-12" data-team="uconn">
+              <img src="../img/galeria/12-t.webp" alt="Lou López hablando con dos compañeras de UConn durante un partido" width="900" height="506" loading="lazy" style="object-position: 58% 40%" />
+              <span class="tile__label">UConn · 2022–23</span>
+            </a>
+            <a class="tile tile--big reveal" id="t-13" href="#foto-13" data-team="fairfield">
+              <img src="../img/galeria/13-t.webp" alt="Lou López lanzando sobre una defensora con Fairfield en Indiana" width="1280" height="852" loading="lazy" style="object-position: 52% 50%" />
+              <span class="tile__label">Fairfield · 2021–22</span>
+            </a>
+            <a class="tile reveal" id="t-14" href="#foto-14" data-team="fairfield">
+              <img src="../img/galeria/14-t.webp" alt="Lou López subiendo a tirar ante Texas en el Torneo NCAA" width="900" height="600" loading="lazy" style="object-position: 50% 45%" />
+              <span class="tile__label">Torneo NCAA · 2022</span>
+            </a>
+            <a class="tile reveal" id="t-15" href="#foto-15" data-team="fairfield">
+              <img src="../img/galeria/15-t.webp" alt="Lou López celebrando en la pista con los puños apretados" width="900" height="600" loading="lazy" style="object-position: 48% 40%" />
+              <span class="tile__label">Fairfield · 2021–22</span>
+            </a>
+            <a class="tile reveal" id="t-16" href="#foto-16" data-team="fairfield">
+              <img src="../img/galeria/16-t.webp" alt="Lou López anotando una bandeja con Fairfield" width="900" height="600" loading="lazy" style="object-position: 55% 45%" />
+              <span class="tile__label">Fairfield · 2021–22</span>
+            </a>
+            <a class="tile reveal" id="t-17" href="#foto-17" data-team="fairfield">
+              <img src="../img/galeria/17-t.webp" alt="Lou López elevándose para un tiro en suspensión con Fairfield" width="900" height="600" loading="lazy" style="object-position: 45% 40%" />
+              <span class="tile__label">Fairfield · 2021–22</span>
+            </a>
+            <a class="tile reveal" id="t-18" href="#foto-18" data-team="fairfield">
+              <img src="../img/galeria/18-t.webp" alt="Lou López superando a una defensora de Siena" width="900" height="600" loading="lazy" style="object-position: 62% 45%" />
+              <span class="tile__label">Fairfield · 2021–22</span>
+            </a>
+            <a class="tile reveal" id="t-19" href="#foto-19" data-team="fairfield">
+              <img src="../img/galeria/19-t.webp" alt="Lou López lanzando en suspensión con Fairfield" width="900" height="491" loading="lazy" style="object-position: 50% 40%" />
+              <span class="tile__label">Fairfield · 2021–22</span>
+            </a>
+            <a class="tile reveal" id="t-20" href="#foto-20" data-team="dallas">
+              <img src="../img/galeria/20-t.webp" alt="Lou López, número 8 con el uniforme blanco de las Dallas Wings, esperando en la pista durante un partido" width="900" height="601" loading="lazy" style="object-position: 50% 35%" />
+              <span class="tile__label">Dallas Wings · WNBA</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lightbox" id="foto-01" role="dialog" aria-label="Foto 1 de 20">
+          <figure>
+            <img src="../img/galeria/01.webp" alt="Lou López, número 19 con la equipación negra del Hozono Global Jairis, en la pista con las manos en la cintura" width="1600" height="1066" loading="lazy" />
+            <figcaption><strong>Hozono Global Jairis</strong>Liga Femenina Endesa </figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-20" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-02" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-01" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-02" role="dialog" aria-label="Foto 2 de 20">
+          <figure>
+            <img src="../img/galeria/02.webp" alt="Lou López, número 11 de UConn, lanzando en suspensión sobre una defensora de Georgetown" width="1064" height="1600" loading="lazy" />
+            <figcaption>UConn · 2022–23 </figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-01" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-03" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-02" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-03" role="dialog" aria-label="Foto 3 de 20">
+          <figure>
+            <img src="../img/galeria/03.webp" alt="La plantilla del Hozono Global Jairis levantando el trofeo de la Copa de la Reina 2025 bajo una lluvia de confeti" width="1600" height="968" loading="lazy" />
+            <figcaption><strong>Hozono Global Jairis</strong>Campeonas de la Copa de la Reina · 2025 <span>Foto: Gigantes del Basket</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-02" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-04" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-03" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-04" role="dialog" aria-label="Foto 4 de 20">
+          <figure>
+            <img src="../img/galeria/04.webp" alt="Lou López sonriendo en el banquillo de las Dallas Wings con una camiseta negra de calentamiento de Texas" width="724" height="1086" loading="lazy" />
+            <figcaption>Dallas Wings · WNBA </figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-03" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-05" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-04" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-05" role="dialog" aria-label="Foto 5 de 20">
+          <figure>
+            <img src="../img/galeria/05.webp" alt="Lou López riendo durante un calentamiento con el Hozono Global Jairis" width="900" height="520" loading="lazy" />
+            <figcaption>Hozono Global Jairis <span>Foto: Gigantes del Basket</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-04" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-06" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-05" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-06" role="dialog" aria-label="Foto 6 de 20">
+          <figure>
+            <img src="../img/galeria/06.webp" alt="Lou López mirando la pista durante un partido en casa en Alcantarilla" width="645" height="430" loading="lazy" />
+            <figcaption><strong>Hozono Global Jairis</strong>Liga Femenina Endesa · 2024 <span>Foto: FEB</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-05" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-07" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-06" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-07" role="dialog" aria-label="Foto 7 de 20">
+          <figure>
+            <img src="../img/galeria/07.webp" alt="Lou López, número 11 de Fairfield, soltando un tiro en suspensión sobre una defensora de Monmouth" width="828" height="1242" loading="lazy" />
+            <figcaption>Fairfield · 2021–22 </figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-06" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-08" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-07" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-08" role="dialog" aria-label="Foto 8 de 20">
+          <figure>
+            <img src="../img/galeria/08.webp" alt="Lou López penetrando hacia el aro con UConn ante Duke" width="1920" height="1080" loading="lazy" />
+            <figcaption>UConn · 2022–23 <span>Foto: UConn Athletics</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-07" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-09" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-08" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-09" role="dialog" aria-label="Foto 9 de 20">
+          <figure>
+            <img src="../img/galeria/09.webp" alt="Lou López protegiendo el balón ante una defensora de Marquette" width="1920" height="1080" loading="lazy" />
+            <figcaption>UConn · 2022–23 <span>Foto: UConn Athletics</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-08" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-10" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-09" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-10" role="dialog" aria-label="Foto 10 de 20">
+          <figure>
+            <img src="../img/galeria/10.webp" alt="Lou López, número 11, con los brazos abiertos en Villanova" width="1920" height="1080" loading="lazy" />
+            <figcaption>UConn · 2022–23 <span>Foto: UConn Athletics</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-09" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-11" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-10" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-11" role="dialog" aria-label="Foto 11 de 20">
+          <figure>
+            <img src="../img/galeria/11.webp" alt="Lou López chocando la mano con una compañera de UConn" width="1920" height="1083" loading="lazy" />
+            <figcaption>UConn · 2022–23 <span>Foto: UConn Athletics</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-10" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-12" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-11" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-12" role="dialog" aria-label="Foto 12 de 20">
+          <figure>
+            <img src="../img/galeria/12.webp" alt="Lou López hablando con dos compañeras de UConn durante un partido" width="1920" height="1080" loading="lazy" />
+            <figcaption>UConn · 2022–23 <span>Foto: UConn Athletics</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-11" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-13" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-12" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-13" role="dialog" aria-label="Foto 13 de 20">
+          <figure>
+            <img src="../img/galeria/13.webp" alt="Lou López lanzando sobre una defensora con Fairfield en Indiana" width="1920" height="1279" loading="lazy" />
+            <figcaption>Fairfield · 2021–22 <span>Foto: Fairfield Athletics</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-12" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-14" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-13" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-14" role="dialog" aria-label="Foto 14 de 20">
+          <figure>
+            <img src="../img/galeria/14.webp" alt="Lou López subiendo a tirar ante Texas en el Torneo NCAA" width="1920" height="1280" loading="lazy" />
+            <figcaption><strong>Fairfield</strong>Torneo NCAA · 2022 <span>Foto: Fairfield Athletics</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-13" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-15" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-14" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-15" role="dialog" aria-label="Foto 15 de 20">
+          <figure>
+            <img src="../img/galeria/15.webp" alt="Lou López celebrando en la pista con los puños apretados" width="1920" height="1280" loading="lazy" />
+            <figcaption>Fairfield · 2021–22 <span>Foto: Fairfield Athletics</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-14" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-16" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-15" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-16" role="dialog" aria-label="Foto 16 de 20">
+          <figure>
+            <img src="../img/galeria/16.webp" alt="Lou López anotando una bandeja con Fairfield" width="1920" height="1280" loading="lazy" />
+            <figcaption>Fairfield · 2021–22 <span>Foto: Fairfield Athletics</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-15" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-17" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-16" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-17" role="dialog" aria-label="Foto 17 de 20">
+          <figure>
+            <img src="../img/galeria/17.webp" alt="Lou López elevándose para un tiro en suspensión con Fairfield" width="1920" height="1280" loading="lazy" />
+            <figcaption>Fairfield · 2021–22 <span>Foto: Fairfield Athletics</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-16" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-18" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-17" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-18" role="dialog" aria-label="Foto 18 de 20">
+          <figure>
+            <img src="../img/galeria/18.webp" alt="Lou López superando a una defensora de Siena" width="1920" height="1280" loading="lazy" />
+            <figcaption>Fairfield · 2021–22 <span>Foto: Fairfield Athletics</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-17" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-19" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-18" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-19" role="dialog" aria-label="Foto 19 de 20">
+          <figure>
+            <img src="../img/galeria/19.webp" alt="Lou López lanzando en suspensión con Fairfield" width="1920" height="1048" loading="lazy" />
+            <figcaption>Fairfield · 2021–22 <span>Foto: Fairfield Athletics</span></figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-18" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-20" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-19" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <div class="lightbox" id="foto-20" role="dialog" aria-label="Foto 20 de 20">
+          <figure>
+            <img src="../img/galeria/20.webp" alt="Lou López, número 8 con el uniforme blanco de las Dallas Wings, esperando en la pista durante un partido" width="1084" height="724" loading="lazy" />
+            <figcaption>Dallas Wings · WNBA </figcaption>
+          </figure>
+          <a class="lightbox__nav lightbox__nav--prev" href="#foto-19" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__nav lightbox__nav--next" href="#foto-01" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg></a>
+          <a class="lightbox__close" href="#t-20" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" /></svg></a>
+        </div>
+        <!-- galeria:fin -->
+      </section>
+
+      <!-- ─────────────── Highlights ───────────────
+           Nine plays cut from FEB and ESPN broadcasts (see design/clips/FUENTES.md; rights still to clear).
+           They load nothing until pressed (preload="none"), so the section costs one poster image per
+           clip. No JavaScript: native controls. -->
+      <section id="highlights" class="highlights">
+        <div class="wrap">
+          <header class="section-head">
+            <p class="section-label"><span>04</span>Jugadas</p>
+            <h2 class="statement">
+              <span style="--i: 0">Unas</span> <span style="--i: 1">cuantas</span> <span style="--i: 2">jugadas,</span>
+              <strong><span style="--i: 3">en</span> <span style="--i: 4">bucle.</span></strong>
+            </h2>
+          </header>
+
+          <ul class="clips">
+            <li>
+              <figure class="clip reveal">
+                <video controls preload="none" playsinline poster="../img/clips/03.webp" width="1280" height="720" aria-label="Lou López anotando un triple desde el lateral a 1:52 del final de la Copa de la Reina 2025, y celebrándolo">
+                  <source src="../img/clips/03.mp4" type="video/mp4" />
+                </video>
+                <figcaption><strong>Final de la Copa de la Reina · 2025</strong> Triple desde el lateral, a 1:52 del final <span>Imágenes: FEB</span></figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="clip reveal">
+                <video controls preload="none" playsinline poster="../img/clips/02.webp" width="1280" height="720" aria-label="Lou López lanzando un triple en transición en la final de la Copa de la Reina">
+                  <source src="../img/clips/02.mp4" type="video/mp4" />
+                </video>
+                <figcaption><strong>Final de la Copa de la Reina · 2025</strong> Triple en transición <span>Imágenes: FEB</span></figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="clip reveal">
+                <video controls preload="none" playsinline poster="../img/clips/04.webp" width="1280" height="720" aria-label="Lou López anotando un tiro en suspensión en la zona apurando la posesión en la final de la Copa de la Reina">
+                  <source src="../img/clips/04.mp4" type="video/mp4" />
+                </video>
+                <figcaption><strong>Final de la Copa de la Reina · 2025</strong> Tiro en suspensión apurando la posesión <span>Imágenes: FEB</span></figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="clip reveal">
+                <video controls preload="none" playsinline poster="../img/clips/05.webp" width="1280" height="720" aria-label="Lou López penetrando y anotando junto al aro ante Perfumerías Avenida">
+                  <source src="../img/clips/05.mp4" type="video/mp4" />
+                </video>
+                <figcaption><strong>LF Endesa · Salamanca 2025</strong> Penetración y canasta, en una noche de 26 puntos <span>Imágenes: FEB</span></figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="clip reveal">
+                <video controls preload="none" playsinline poster="../img/clips/06.webp" width="1280" height="720" aria-label="Lou López anotando una bandeja ante Perfumerías Avenida">
+                  <source src="../img/clips/06.mp4" type="video/mp4" />
+                </video>
+                <figcaption><strong>LF Endesa · Salamanca 2025</strong> Bandeja <span>Imágenes: FEB</span></figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="clip reveal">
+                <video controls preload="none" playsinline poster="../img/clips/07.webp" width="1280" height="720" aria-label="Lou López anotando un triple ante Perfumerías Avenida">
+                  <source src="../img/clips/07.mp4" type="video/mp4" />
+                </video>
+                <figcaption><strong>LF Endesa · Salamanca 2025</strong> Triple <span>Imágenes: FEB</span></figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="clip reveal">
+                <video controls preload="none" playsinline poster="../img/clips/08.webp" width="1280" height="720" aria-label="Lou López superando a su defensora con un crossover y anotando">
+                  <source src="../img/clips/08.mp4" type="video/mp4" />
+                </video>
+                <figcaption><strong>LF Endesa · Salamanca 2025</strong> Crossover y canasta <span>Imágenes: FEB</span></figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="clip reveal">
+                <video controls preload="none" playsinline poster="../img/clips/09.webp" width="1280" height="720" aria-label="Lou López anotando con contacto ante Perfumerías Avenida">
+                  <source src="../img/clips/09.mp4" type="video/mp4" />
+                </video>
+                <figcaption><strong>LF Endesa · Salamanca 2025</strong> Penetración, canasta y falta <span>Imágenes: FEB</span></figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure class="clip reveal">
+                <video controls preload="none" playsinline poster="../img/clips/10.webp" width="1280" height="720" aria-label="Lou López anotando un triple con UConn ante Ohio State en el Sweet 16 de 2023">
+                  <source src="../img/clips/10.mp4" type="video/mp4" />
+                </video>
+                <figcaption><strong>NCAA Sweet 16 · 2023</strong> Triple con UConn ante Ohio State <span>Imágenes: ESPN</span></figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ─────────────── Contact ───────────────
+           The email address is a PLACEHOLDER (the .example domain cannot exist): replace it in both
+           places below. Instagram and TikTok are her public accounts; the club link is the club's own site. -->
+      <section id="contact" class="contact">
+        <svg class="contact__mark" viewBox="1220 142 410 640" fill="currentColor" aria-hidden="true">
+          <path d="M1356 159 1456 142 1329 639l63-9.5-7 27L1220 682ZM1481 299l96-18-107 424 160-35-19 61-265 51Z" />
+        </svg>
+        <div class="wrap">
+          <header class="section-head">
+            <p class="section-label"><span>05</span>Contacto</p>
+            <h2 class="statement">
+              <span style="--i: 0">Ponte</span> <span style="--i: 1">en</span>
+              <strong><span style="--i: 2">contacto.</span></strong>
+            </h2>
+          </header>
+
+          <div class="contact__body">
+            <p class="contact__lead reveal">Para prensa y colaboraciones, o simplemente para saludar.</p>
+            <ul class="contact__list">
+              <li class="reveal">
+                <a href="mailto:hello@loulopez.example">
+                  <span class="contact__kind">Correo</span>
+                  <span class="contact__value">hello@loulopez.example</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M2 12h20M15 5l7 7-7 7" /></svg>
+                </a>
+              </li>
+              <li class="reveal">
+                <a href="https://www.instagram.com/loulpzs/" target="_blank" rel="noopener">
+                  <span class="contact__kind">Instagram</span>
+                  <span class="contact__value">@loulpzs</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11" /></svg>
+                </a>
+              </li>
+              <li class="reveal">
+                <a href="https://www.tiktok.com/@loulpzs" target="_blank" rel="noopener">
+                  <span class="contact__kind">TikTok</span>
+                  <span class="contact__value">@loulpzs</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11" /></svg>
+                </a>
+              </li>
+              <li class="reveal">
+                <a href="https://www.hozonojairis.com/" target="_blank" rel="noopener">
+                  <span class="contact__kind">Club</span>
+                  <span class="contact__value">Hozono Global Jairis</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11" /></svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="site-footer__top">
+          <a href="#home" class="footer-brand" aria-label="Lou López Sénéchal, volver arriba">
+            <svg viewBox="0 0 280 280" fill="currentColor" aria-hidden="true">
+            <path d="M100 0H280V30H100Z M250 0H280V192H250Z M0 88H30V280H0Z M0 250H180V280H0Z M50 125H230V155H50Z M200 30H250V37.3L85.6 125H50V110Z M80 250H30V242.7L194.4 155H230V170Z" />
+          </svg>
+            <span>Lou López Sénéchal</span>
+          </a>
+          <nav class="footer-nav" aria-label="Pie de página">
+            <a href="#home">Inicio</a>
+            <a href="#about">Sobre mí</a>
+            <a href="#career">Trayectoria</a>
+            <a href="#highlights">Jugadas</a>
+            <a href="#contact">Contacto</a>
+          </nav>
+        </div>
+        <div class="site-footer__bottom">
+          <p>© 2026 Lou López Sénéchal</p>
+          <a class="site-footer__credit" href="https://diegomorales.es" target="_blank" rel="noopener">
+            Web de
+            <img src="../img/dm-monograma.png" alt="Diego Morales" width="138" height="96" loading="lazy" />
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
