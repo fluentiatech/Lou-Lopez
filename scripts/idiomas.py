@@ -286,7 +286,6 @@ T = [
     ("For press and partnerships, or just to say hello.",
      "Para prensa y colaboraciones, o simplemente para saludar.",
      "Pour la presse et les partenariats, ou simplement pour dire bonjour."),
-    ('<span class="contact__kind">Email</span>', '<span class="contact__kind">Correo</span>', '<span class="contact__kind">E-mail</span>'),
 
     # alt texts and video labels
     ('alt="Lou López in the black and yellow Hozono Global Jairis kit, holding a basketball on her shoulder and pointing at the camera"',
